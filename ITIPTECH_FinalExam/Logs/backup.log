@@ -1,0 +1,196 @@
+2026-12-04 21:04:05,823 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-04 21:04:05 ===
+2026-12-04 21:04:05,823 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-04 21:04:05,823 [INFO] DRY-RUN COPY Data/students.xml -> Backups/students.xml
+2026-12-04 21:04:05,823 [INFO] DRY-RUN COPY Reports/students.html -> Backups/students.html
+2026-12-04 21:04:05,823 [INFO] DRY-RUN COPY Reports/students.xsl -> Backups/students.xsl
+2026-12-04 21:04:05,824 [INFO] Summary | Copied: 0 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-04 21:04:05,824 [INFO] === Backup Run Completed ===
+2026-12-04 21:04:05,873 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-04 21:04:05 ===
+2026-12-04 21:04:05,873 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-04 21:04:05,874 [INFO] COPIED Data/students.xml -> Backups/students.xml
+2026-12-04 21:04:05,874 [INFO] COPIED Reports/students.html -> Backups/students.html
+2026-12-04 21:04:05,875 [INFO] COPIED Reports/students.xsl -> Backups/students.xsl
+2026-12-04 21:04:05,875 [INFO] Summary | Copied: 3 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-04 21:04:05,875 [INFO] === Backup Run Completed ===
+2026-12-04 21:04:05,919 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-04 21:04:05 ===
+2026-12-04 21:04:05,919 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-04 21:04:05,919 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-04 21:04:05,919 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-04 21:04:05,919 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-04 21:04:05,919 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-04 21:04:05,919 [INFO] === Backup Run Completed ===
+2026-12-05 10:40:49,231 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 10:40:49 ===
+2026-12-05 10:40:49,231 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:40:49,231 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 10:40:49,232 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 10:40:49,232 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 10:40:49,232 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:40:49,232 [INFO] === Backup Run Completed ===
+2026-12-05 10:40:49,258 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 10:40:49 ===
+2026-12-05 10:40:49,258 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:40:49,258 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,258 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,258 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,258 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:40:49,258 [INFO] === Backup Run Completed ===
+2026-12-05 10:40:49,285 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 10:40:49 ===
+2026-12-05 10:40:49,286 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:40:49,286 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,286 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,286 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 10:40:49,286 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:40:49,286 [INFO] === Backup Run Completed ===
+2026-12-05 10:44:23,985 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 10:44:23 ===
+2026-12-05 10:44:23,985 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:44:23,985 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 10:44:23,985 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 10:44:23,985 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 10:44:23,985 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:44:23,985 [INFO] === Backup Run Completed ===
+2026-12-05 10:44:24,009 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 10:44:24 ===
+2026-12-05 10:44:24,009 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:44:24,009 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,009 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,009 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,009 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:44:24,009 [INFO] === Backup Run Completed ===
+2026-12-05 10:44:24,032 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 10:44:24 ===
+2026-12-05 10:44:24,033 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 10:44:24,033 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,033 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,033 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 10:44:24,033 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 10:44:24,033 [INFO] === Backup Run Completed ===
+2026-12-05 11:22:53,319 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 11:22:53 ===
+2026-12-05 11:22:53,319 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 11:22:53,319 [INFO] DRY-RUN COPY Data/students.xml -> Backups/students.xml
+2026-12-05 11:22:53,319 [INFO] DRY-RUN COPY Reports/students.html -> Backups/students.html
+2026-12-05 11:22:53,319 [INFO] DRY-RUN COPY Reports/students.xsl -> Backups/students.xsl
+2026-12-05 11:22:53,320 [INFO] Summary | Copied: 0 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-05 11:22:53,320 [INFO] === Backup Run Completed ===
+2026-12-05 11:28:40,939 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 11:28:40 ===
+2026-12-05 11:28:40,939 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 11:28:40,940 [INFO] DRY-RUN COPY Data/students.xml -> Backups/students.xml
+2026-12-05 11:28:40,940 [INFO] DRY-RUN COPY Reports/students.html -> Backups/students.html
+2026-12-05 11:28:40,940 [INFO] DRY-RUN COPY Reports/students.xsl -> Backups/students.xsl
+2026-12-05 11:28:40,940 [INFO] Summary | Copied: 0 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-05 11:28:40,940 [INFO] === Backup Run Completed ===
+2026-12-05 11:28:51,466 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 11:28:51 ===
+2026-12-05 11:28:51,466 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 11:28:51,466 [INFO] COPIED Data/students.xml -> Backups/students.xml
+2026-12-05 11:28:51,466 [INFO] COPIED Reports/students.html -> Backups/students.html
+2026-12-05 11:28:51,467 [INFO] COPIED Reports/students.xsl -> Backups/students.xsl
+2026-12-05 11:28:51,467 [INFO] Summary | Copied: 3 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-05 11:28:51,467 [INFO] === Backup Run Completed ===
+2026-12-05 11:31:25,341 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 11:31:25 ===
+2026-12-05 11:31:25,341 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 11:31:25,341 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 11:31:25,341 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 11:31:25,341 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 11:31:25,341 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 11:31:25,341 [INFO] === Backup Run Completed ===
+2026-12-05 11:31:33,301 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 11:31:33 ===
+2026-12-05 11:31:33,301 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 11:31:33,301 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 11:31:33,301 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 11:31:33,301 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 11:31:33,302 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 11:31:33,302 [INFO] === Backup Run Completed ===
+2026-12-05 12:39:56,068 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 12:39:56 ===
+2026-12-05 12:39:56,069 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 12:39:56,069 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 12:39:56,069 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 12:39:56,069 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 12:39:56,069 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 12:39:56,069 [INFO] === Backup Run Completed ===
+2026-12-05 12:46:21,888 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 12:46:21 ===
+2026-12-05 12:46:21,889 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 12:46:21,889 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 12:46:21,889 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 12:46:21,889 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 12:46:21,889 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 12:46:21,889 [INFO] === Backup Run Completed ===
+2026-12-05 12:57:23,670 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 12:57:23 ===
+2026-12-05 12:57:23,671 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 12:57:23,671 [INFO] DRY-RUN COPY Data/students.xml -> Backups/students.xml
+2026-12-05 12:57:23,671 [INFO] DRY-RUN COPY Reports/students.html -> Backups/students.html
+2026-12-05 12:57:23,671 [INFO] DRY-RUN COPY Reports/students.xsl -> Backups/students.xsl
+2026-12-05 12:57:23,671 [INFO] Summary | Copied: 0 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-05 12:57:23,671 [INFO] === Backup Run Completed ===
+2026-12-05 12:57:23,694 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 12:57:23 ===
+2026-12-05 12:57:23,694 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 12:57:23,695 [INFO] COPIED Data/students.xml -> Backups/students.xml
+2026-12-05 12:57:23,695 [INFO] COPIED Reports/students.html -> Backups/students.html
+2026-12-05 12:57:23,695 [INFO] COPIED Reports/students.xsl -> Backups/students.xsl
+2026-12-05 12:57:23,695 [INFO] Summary | Copied: 3 | Skipped: 0 | Failed: 0 | Status: SUCCESS
+2026-12-05 12:57:23,695 [INFO] === Backup Run Completed ===
+2026-12-05 12:57:23,718 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 12:57:23 ===
+2026-12-05 12:57:23,718 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 12:57:23,718 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 12:57:23,718 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 12:57:23,718 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 12:57:23,718 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 12:57:23,718 [INFO] === Backup Run Completed ===
+2026-12-05 13:29:29,992 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 13:29:29 ===
+2026-12-05 13:29:29,992 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 13:29:29,992 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 13:29:29,992 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 13:29:29,992 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 13:29:29,992 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 13:29:29,992 [INFO] === Backup Run Completed ===
+2026-12-05 13:40:56,612 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 13:40:56 ===
+2026-12-05 13:40:56,612 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 13:40:56,612 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 13:40:56,612 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 13:40:56,612 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 13:40:56,612 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 13:40:56,612 [INFO] === Backup Run Completed ===
+2026-12-05 13:41:51,293 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 13:41:51 ===
+2026-12-05 13:41:51,294 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 13:41:51,294 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 13:41:51,294 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 13:41:51,294 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 13:41:51,294 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 13:41:51,294 [INFO] === Backup Run Completed ===
+2026-12-05 15:13:13,941 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 15:13:13 ===
+2026-12-05 15:13:13,941 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:13:13,941 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 15:13:13,941 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 15:13:13,941 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 15:13:13,941 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:13:13,941 [INFO] === Backup Run Completed ===
+2026-12-05 15:13:45,659 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 15:13:45 ===
+2026-12-05 15:13:45,659 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:13:45,659 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 15:13:45,659 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 15:13:45,659 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 15:13:45,659 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:13:45,659 [INFO] === Backup Run Completed ===
+2026-12-05 15:15:21,598 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 15:15:21 ===
+2026-12-05 15:15:21,599 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:15:21,599 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 15:15:21,599 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 15:15:21,599 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 15:15:21,599 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:15:21,599 [INFO] === Backup Run Completed ===
+2026-12-05 15:15:26,420 [INFO] === Backup Run Started | Mode: ACTUAL BACKUP | Timestamp: 2026-12-05 15:15:26 ===
+2026-12-05 15:15:26,421 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:15:26,421 [WARNING] SKIPPED Data/students.xml -> Backups/students.xml (destination already exists; overwrite prohibited)
+2026-12-05 15:15:26,421 [WARNING] SKIPPED Reports/students.html -> Backups/students.html (destination already exists; overwrite prohibited)
+2026-12-05 15:15:26,421 [WARNING] SKIPPED Reports/students.xsl -> Backups/students.xsl (destination already exists; overwrite prohibited)
+2026-12-05 15:15:26,421 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:15:26,421 [INFO] === Backup Run Completed ===
+2026-12-05 15:23:07,174 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 15:23:07 ===
+2026-12-05 15:23:07,174 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:23:07,174 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 15:23:07,174 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 15:23:07,174 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 15:23:07,174 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:23:07,174 [INFO] === Backup Run Completed ===
+2026-12-05 15:51:16,616 [INFO] === Backup Run Started | Mode: DRY-RUN | Timestamp: 2026-12-05 15:51:16 ===
+2026-12-05 15:51:16,617 [INFO] Selected files (3): Data/students.xml, Reports/students.html, Reports/students.xsl
+2026-12-05 15:51:16,617 [INFO] DRY-RUN SKIP Data/students.xml -> Backups/students.xml (already exists)
+2026-12-05 15:51:16,617 [INFO] DRY-RUN SKIP Reports/students.html -> Backups/students.html (already exists)
+2026-12-05 15:51:16,617 [INFO] DRY-RUN SKIP Reports/students.xsl -> Backups/students.xsl (already exists)
+2026-12-05 15:51:16,617 [INFO] Summary | Copied: 0 | Skipped: 3 | Failed: 0 | Status: SUCCESS
+2026-12-05 15:51:16,617 [INFO] === Backup Run Completed ===
