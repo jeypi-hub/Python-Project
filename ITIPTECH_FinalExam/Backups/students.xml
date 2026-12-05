@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns="http://example.edu/ipt1">
+    <student id="2026-001" program="BSIT">
+        <name>Juan Dela Cruz</name><grade>1.50</grade>
+    </student>
+    <student id="2026-002" program="BSCS">
+        <name>Maria Santos</name><grade>1.75</grade>
+    </student>
+    <student id="2026-003" program="BSIT">
+        <name>Pedro Reyes</name><grade>2.00</grade>
+    </student>
+    <student id="2026-004" program="BSIT">
+        <name>Anna Garcia</name><grade>1.25</grade>
+    </student>
+    <student id="2026-005" program="BSCS">
+        <name>Mark Rivera</name><grade>1.75</grade>
+    </student>
+    <student id="2026-006" program="BSIT">
+        <name>Lea Mendoza</name><grade>1.50</grade>
+    </student>
+    <student id="001" program="BSIT">
+        <name>John Paul</name><grade>1.50</grade>
+    </student>
+    <student id="002" program="BSIT">
+        <name>Paul</name><grade>1.00</grade>
+    </student>
+    <student id="003" program="BSIT">
+        <name>Paul</name><grade>1.50</grade>
+    </student>
+</students>

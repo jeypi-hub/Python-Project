@@ -1,0 +1,139 @@
+================================================================================================================================================================================
+ITIPTECH PRACTICAL EXAM - TEST VERIFICATION RECORD
+Project : Integrated Python Student Records Processing and Backup System
+Date    : 2026-12-05    Tester : ____________________
+Run env : macOS Darwin 27.2.0 (arm64) | Python 3.15.2 (.venv) | lxml 6.2.1
+Data    : Data/students.xml 9 records / 1057 B / sha256 7e71bab094e371cfee7339a58b4eeb1d220b11176345428daae0f58b2f49c742
+Report  : Reports/students.html 5857 B / 10 <tr> (1 header + 9 data rows) / sha256 6d394d58ccdb1f12...
+Legend  : [X] P = passed;  [X] F = failed;  [ ] P / [ ] F = pending capture;  cell / stands for a pipe
+================================================================================================================================================================================
+
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| ID | Test Case                | Command / Procedure              | Expected Result                          | Actual Result                                        | Status  |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 01 | System Information       | python3 system_info.py           | Displays OS name/release/arch, Python    | Exit 0. Darwin 27.2.0 (arm64), Python 3.15.2, user   | [X] P   |
+|    |                          |                                  | version, logged-in user and CWD;         | johnpaulserniculapaglinawan, CWD                     | [ ] F   |
+|    |                          |                                  | verifies Data, students.xml, Reports,    | <project>/ITIPTECH_FinalExam. All 5 items             |         |
+|    |                          |                                  | Backups, Logs (creates Reports/ if       | [EXISTS]; final line: 'All required project paths    |         |
+|    |                          |                                  | absent).                                 | verified successfully.'                             |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 02 | SAX Parsing              | python3 sax_reader.py            | Prints ID, Name, Program, Grade for all  | Exit 0. 9 lines in document order (2026-001 Juan     | [X] P   |
+|    |                          |                                  | 9 students via ContentHandler +          | Dela Cruz ... 001 John Paul ... 003 Paul). 'Total    | [ ] F   |
+|    |                          |                                  | character buffer; rejects any element    | Records Parsed: 9'. A namespace-less document is     |         |
+|    |                          |                                  | outside the expected namespace.          | now rejected: exit 1, 'SAX Error: Unexpected XML     |         |
+|    |                          |                                  |                                          | namespace (no namespace). Expected                   |         |
+|    |                          |                                  |                                          | http://example.edu/ipt1'. Same for a single element  |         |
+|    |                          |                                  |                                          | carrying xmlns="".                                   |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 03 | DOM Parsing              | python3 dom_reader.py            | Extracts all 9 students with             | Exit 0. Same 9 records with identical values.       | [X] P   |
+|    |                          |                                  | getElementsByTagNameNS and prints total  | 'Total Processed Records: 9'.                        | [ ] F   |
+|    |                          |                                  | processed count (9).                     |                                                      |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 04 | XPath Queries            | python3 xpath_report.py          | 9 IDs/names, 7 BSIT students, total = 9, | Exit 0. 9 IDs/names; 'Students Enrolled in BSIT (7   | [X] P   |
+|    |                          |                                  | 6 students grade < 1.75, average = 1.53  | students)' = 2026-001/2026-003/2026-004/2026-006/    | [ ] F   |
+|    |                          |                                  | (exact 1.5277777777777777).             | 001/002/003; 'Total Number of Students: 9';          |         |
+|    |                          |                                  |                                          | 'Students with Grade < 1.75 (6 students)' =          |         |
+|    |                          |                                  |                                          | 2026-001/2026-004/2026-006/001/002/003;              |         |
+|    |                          |                                  |                                          | 'Average Grade of All Students: 1.53                  |         |
+|    |                          |                                  |                                          | (exact: 1.5277777777777777)'.                        |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 05 | XSLT Transformation      | python3 transform_report.py      | Generates styled HTML5                   | Exit 0. 'Successfully generated HTML report:        | [X] P   |
+|    |                          | (then open                       | Reports/students.html with 9 data rows   | Reports/students.html'. File 5857 bytes; starts      | [ ] F   |
+|    |                          | Reports/students.html)           | and summary count 9.                     | with <!DOCTYPE html>; 10 <tr> = 1 header + 9 data     |         |
+|    |                          |                                  |                                          | rows; footer 'Total Student Records: 9'.             |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 06 | Backup Dry-Run           | python3 safe_backup.py --dry-run | Lists files to back up without copying   | Exit 0. Backups/ is empty, so it prints 3x            | [X] P   |
+|    |                          |                                  | anything into Backups/; logs DRY-RUN      | '[DRY-RUN] Would copy <src> -> Backups/<file>' and    | [ ] F   |
+|    |                          |                                  | lines to Logs/backup.log.                | Summary Copied 0 / Skipped 0 / Failed 0; nothing is   |         |
+|    |                          |                                  |                                          | copied (12:57:23 run).                               |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 07 | Actual Backup            | python3 safe_backup.py           | Copies Data/ and Reports/ files via      | Exit 0 (12:57:23). 3x '[COPIED] <src> ->             | [X] P   |
+|    |                          |                                  | shutil.copy2 into Backups/; summary      | Backups/<file>'; Summary Copied 3 / Skipped 0 /       | [ ] F   |
+|    |                          |                                  | Copied=3, Skipped=0.                     | Failed 0. Backups/ now holds the 1057 B students.xml, |         |
+|    |                          |                                  |                                          | 6446 B students.xsl, 5857 B students.html.           |         |
+|    |                          |                                  |                                          | The previous 6-record copies were moved (not          |         |
+|    |                          |                                  |                                          | deleted) to Backups_hold_2026-12-05_run3/.            |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 08 | Duplicate File           | Re-run: python3 safe_backup.py   | Skips existing files in Backups/ without | Exit 0 (12:57:23, immediately after 07). 3x           | [X] P   |
+|    | Protection               |                                  | overwriting; logs warnings; Copied=0,    | '[WARNING - SKIPPED] Backups/<file> already          | [ ] F   |
+|    |                          |                                  | Skipped=3.                               | exists; not overwriting.'; log WARNING lines          |         |
+|    |                          |                                  |                                          | '(destination already exists; overwrite               |         |
+|    |                          |                                  |                                          | prohibited)'; Summary Copied 0 / Skipped 3 /          |         |
+|    |                          |                                  |                                          | Failed 0 / Status: SUCCESS.                           |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 09 | Missing XML File         | Run parser against a missing XML | Clean FileNotFoundError message to       | sax_reader.py and dom_reader.py each printed to      | [X] P   |
+|    | Handling                 | path (temp CWD; Data/ untouched) | stderr and non-zero exit, no unhandled   | stderr 'Error: Input file not found:                 | [ ] F   |
+|    |                          |                                  | traceback; students.xml not modified.    | Data/students.xml' and exited 1, with no traceback.   |         |
+|    |                          |                                  |                                          | Data/students.xml untouched and still [EXISTS].      |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 10 | Backup File Verification | Compare SHA-256 hashes and byte  | SHA-256 digests and file sizes in        | Matched on 2026-12-05 12:57: all 3 pairs identical.  | [X] P   |
+|    | (SHA-256 / File Size)    | sizes of Backups/* vs Data/ &    | Backups/ match the source files in Data/ | students.xml 1057 B 7e71bab0...; students.xsl        | [ ] F   |
+|    |                          | Reports/                         | and Reports/ identically.                | 6446 B d29d35cd...; students.html 5857 B             |         |
+|    |                          |                                  |                                          | 6d394d58...                                          |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+| 11 | Logging                  | Inspect Logs/backup.log          | Contains timestamped entries for mode,   | Append-only log holds timestamped Started /           | [X] P   |
+|    |                          |                                  | selected, copied, skipped warnings,      | Selected / DRY-RUN COPY / COPIED / SKIPPED WARNING   | [ ] F   |
+|    |                          |                                  | errors, and status.                      | / Summary / Completed lines for every run, e.g.       |         |
+|    |                          |                                  |                                          | '2026-12-05 12:57:23,695 [INFO] Summary / Copied: 3  |         |
+|    |                          |                                  |                                          | / Skipped: 0 / Failed: 0 / Status: SUCCESS'.          |         |
++----+--------------------------+----------------------------------+------------------------------------------+------------------------------------------------------+---------+
+
+Notes / Screenshot Checklist (save inside Screenshots/):
+[X] Browser view: Reports/students.html  ->  Screenshots/05_browser_students_html.png  (9 rows, footer 9)
+[X] Terminal captures 06/07/08 rendered from the captured console output (see notes below)
+[ ] Terminal captures for cases 01-05 and 09-11 (capture order below)
+[ ] Windows Task Scheduler: ITIPTECH_Practical_Backup_Demo configuration (needs a Windows host)
+
+Screenshot files in capture order (all terminal except 05, which is done):
+[ ] Screenshots/01_system_info.png               - python3 system_info.py
+[ ] Screenshots/02_sax_reader.png                - python3 sax_reader.py
+[ ] Screenshots/03_dom_reader.png                - python3 dom_reader.py
+[ ] Screenshots/04_xpath_report.png              - python3 xpath_report.py
+[ ] Screenshots/05_terminal_transform_report.png - python3 transform_report.py
+[X] Screenshots/05_browser_students_html.png     - browser view (recaptured 2026-12-05, 9 rows)
+[X] Screenshots/06_safe_backup_dryrun.png        - python3 safe_backup.py --dry-run (12:57:23, Copied 0/Skipped 0)
+[X] Screenshots/07_safe_backup_copy.png          - python3 safe_backup.py (12:57:23, Copied 3)
+[X] Screenshots/08_safe_backup_duplicate.png     - python3 safe_backup.py again (12:57:23, Skipped 3)
+[ ] Screenshots/09_missing_xml.png               - parser run from a temp CWD
+[ ] Screenshots/10_sha256_and_sizes.png          - hash + ls -l of the three pairs
+[ ] Screenshots/11_backup_log.png                - tail -n 40 Logs/backup.log
+[ ] Screenshots/12_windows_task_scheduler.png    - Task Scheduler (needs a Windows host)
+
+Remarks - merged timeline (local time):
+- 2026-12-04 20:52  Data/students.xml (758 B, 6 records) and Reports/students.xsl
+                    (6446 B) reach their baseline versions.
+- 2026-12-04 21:04  First real backup run: Copied 3 / Skipped 0 (Logs/backup.log).
+- 2026-12-05 10:44  Dry-run, then two backup runs against the populated Backups/:
+                    Copied 0 / Skipped 3 each, three overwrite-prohibited warnings.
+                    Reports/students.html regenerates at 5495 B.
+- 2026-12-05 11:03  Browser view of the 6-record report captured to
+                    Screenshots/05_browser_students_html.png.
+- 2026-12-05 11:10  The three files in Backups/ were moved (not deleted) to
+                    Backups_hold_2026-12-05/; hashes verified identical after the
+                    move. Backups/ is now empty (0 entries).
+- 2026-12-05 11:28  Backup runs against the then-empty Backups/: 11:28:40 dry-run,
+                    11:28:51 actual run Copied: 3, 11:31:25 dry-run (skip 3).
+- 2026-12-05 12:46  Data/students.xml edited (by hand): 9 records now, 1057 B,
+                    sha256 7e71bab094e371cfee7339a58b4eeb1d220b11176345428daae0f58b2f49c742.
+- 2026-12-05 12:57  Reports/students.html regenerated for the 9-record file:
+                    5857 B, 10 <tr> (1 header + 9 data rows),
+                    sha256 6d394d58ccdb1f1295bc320700179bd80109bf921c439722324689f275bb7aa4.
+- 2026-12-05 12:57  The three 6-record copies were moved (not deleted) to
+                    Backups_hold_2026-12-05_run3/ together with the old 6-row
+                    browser capture (05_browser_students_html_6records.png).
+- 2026-12-05 12:57  Fresh evidence on the 9-record file: 12:57:23 dry-run
+                    (Would copy x3, Copied 0 / Skipped 0), 12:57:23 actual run
+                    (Copied 3 / Skipped 0), 12:57:23 re-run (Copied 0 / Skipped 3).
+- 2026-12-05 12:57  Case 10 re-checked after the fresh backup: all 3 digest/size
+                    pairs match (1057 / 6446 / 5857 B).
+- Note              Cases 01-04, 05-terminal, 09, 10 and 11 outputs above were
+                    taken with the 9-record file; the 06/07/08 screenshots are
+                    HTML renders of the exact console text captured at 12:57:23,
+                    not grabs of a Terminal window (a Terminal grab can replace
+                    them without changing the recorded results).
+- Note              Row 10 digests are shortened to 8 hex chars; the full 64-char
+                    digests matched exactly for all three pairs.
+- Note              Case 09 runs from a temp CWD so Data/students.xml stays intact.
+- Note              Data/students.xml was never modified by any script run in this
+                    record; its 9-record hash is unchanged before and after.
+================================================================================================================================================================================
